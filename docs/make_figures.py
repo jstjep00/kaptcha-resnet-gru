@@ -32,6 +32,7 @@ LINE = 1.5  # points: a 2px line in the SVG
 def style(t):
     plt.rcParams.update({
         "font.family": "DejaVu Sans", "font.size": 10, "svg.fonttype": "path",
+        "svg.hashsalt": "kaptcha-resnet-gru",  # stable SVG ids: rebuilds are byte-identical
         "figure.facecolor": t["surface"], "axes.facecolor": t["surface"],
         "savefig.facecolor": t["surface"], "text.color": t["text"],
         "axes.labelcolor": t["muted"], "axes.edgecolor": t["axis"],
