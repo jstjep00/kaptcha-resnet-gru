@@ -1,0 +1,10 @@
+# ResNet-GRU solver (kaptcha_solver.py).
+# For a Pascal GPU (GTX 10xx) install torch from the CUDA 12.6 index, the newest
+# that still ships sm_6x kernels:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+torch>=2.6
+numpy
+pillow
+pytest
+# optional: --wandb-project logging
+wandb
